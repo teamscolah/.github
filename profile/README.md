@@ -15,4 +15,13 @@
 | **Scolah Compass Exchange** | Moves data between Scolah Compass and the systems around it. |
 | **Scolah Compass Platform** | Runs Scolah Compass on your own servers. |
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="team-map-dark.svg">
+    <img alt="A world map with the team's countries lit up: Canada, the United States, the United Kingdom, the Netherlands, Germany, Ghana and Zambia" src="team-map.svg" width="720">
+  </picture>
+</p>
+
+<p align="center">Our team works from Canada, the United States, the United Kingdom, the Netherlands, Germany, Ghana and Zambia.</p>
+
 <p align="center"><a href="https://scolah.com">scolah.com</a> · <a href="https://docs.scolah.com">docs.scolah.com</a></p>
